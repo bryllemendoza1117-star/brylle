@@ -10,6 +10,7 @@ class AdminController extends Controller
 {
     public function __construct()
     {
+        // test
         $this->middleware('admin');
     }
 
